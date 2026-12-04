@@ -1,7 +1,7 @@
 # RotaCerta - Calculadora de Custo de Viagem
 
 **Aluno:** Carlos Eduardo Wessling  
-**Disciplina:** Programação Web
+**Disciplina:** Programação Para Web 1
 
 ## Sobre o projeto
 
