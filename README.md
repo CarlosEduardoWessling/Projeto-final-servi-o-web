@@ -9,7 +9,7 @@ O RotaCerta é uma calculadora para ter uma ideia de quanto vai custar uma viage
 
 Eu já tinha feito essa calculadora no Projeto Incremental 2, usando HTML, CSS e JavaScript. Neste trabalho final, passei o projeto para React, mantendo a ideia original e acrescentando algumas funções.
 
-## O que dá para fazer
+## O que que dá para fazer
 
 - Calcular o gasto de combustível e o custo total da viagem.
 - Incluir a volta e dividir o valor entre os passageiros.
